@@ -34,7 +34,7 @@ In the iPhone Settings app, go to "Notifications" → "Tomodee" and make sure no
 
 ### How do I delete my account?
 
-Go to your profile picture (top left) → "Settings" → "Delete account". Deletion cannot be undone. What is deleted and what is kept is described in Section 8 of the [Privacy Policy]({{ site.baseurl }}/en/privacy/).
+Go to your profile picture (top left) → "Settings" → "Delete account". Deletion cannot be undone. What is deleted and what is kept is described in Section 7 of the [Privacy Policy]({{ site.baseurl }}/en/privacy/).
 
 ## Operator
 
