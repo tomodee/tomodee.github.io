@@ -1,0 +1,46 @@
+{%- assign key = page.key -%}
+{%- if key == "home" -%}{%- assign tail = "" -%}{%- else -%}{%- assign tail = key | append: "/" -%}{%- endif -%}
+{%- if page.lang == "en" -%}{%- assign home = "/en/" -%}{%- elsif page.lang == "ko" -%}{%- assign home = "/ko/" -%}{%- else -%}{%- assign home = "/" -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if key == "home" %}Tomodee{% else %}{{ page.title }} | Tomodee{% endif %}</title>
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/site.css">
+<link rel="alternate" hreflang="ja" href="{{ site.baseurl }}/{{ tail }}">
+<link rel="alternate" hreflang="en" href="{{ site.baseurl }}/en/{{ tail }}">
+<link rel="alternate" hreflang="ko" href="{{ site.baseurl }}/ko/{{ tail }}">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="{{ site.baseurl }}{{ home }}">Tomodee</a>
+  <nav class="lang" aria-label="Language">
+    <a href="{{ site.baseurl }}/{{ tail }}" lang="ja"{% if page.lang == "ja" %} aria-current="page"{% endif %}>日本語</a>
+    <a href="{{ site.baseurl }}/en/{{ tail }}" lang="en"{% if page.lang == "en" %} aria-current="page"{% endif %}>English</a>
+    <a href="{{ site.baseurl }}/ko/{{ tail }}" lang="ko"{% if page.lang == "ko" %} aria-current="page"{% endif %}>한국어</a>
+  </nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer class="site">
+  <nav>
+  {%- if page.lang == "en" %}
+    <a href="{{ site.baseurl }}/en/privacy/">Privacy Policy</a>
+    <a href="{{ site.baseurl }}/en/terms/">Terms of Use</a>
+    <a href="{{ site.baseurl }}/en/support/">Support</a>
+  {%- elsif page.lang == "ko" %}
+    <a href="{{ site.baseurl }}/ko/privacy/">개인정보 처리방침</a>
+    <a href="{{ site.baseurl }}/ko/terms/">이용약관</a>
+    <a href="{{ site.baseurl }}/ko/support/">지원</a>
+  {%- else %}
+    <a href="{{ site.baseurl }}/privacy/">プライバシーポリシー</a>
+    <a href="{{ site.baseurl }}/terms/">利用規約</a>
+    <a href="{{ site.baseurl }}/support/">サポート</a>
+  {%- endif %}
+  </nav>
+  <p>© 2026 株式会社Tetrabox</p>
+</footer>
+</body>
+</html>

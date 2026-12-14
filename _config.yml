@@ -1,0 +1,9 @@
+title: Tomodee
+baseurl: /tomodee
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+exclude:
+  - README.md
+permalink: pretty
