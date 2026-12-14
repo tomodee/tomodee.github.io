@@ -22,7 +22,7 @@ Tetrabox Inc. (株式会社Tetrabox, "we", "us") sets out this Privacy Policy to
 ### Information you enter
 
 - Your profile (display name, username, profile picture, bio, age range, gender, the platforms you play on, play style, etc.)
-- In-game IDs (EA ID, PSN ID, etc.), Discord username, and social media accounts
+- In-game IDs (EA ID, PSN ID, etc.), Discord username, social media accounts, and website
 - Posts such as recruitments, chat messages, and feedback
 - The content of reports and inquiries
 
@@ -30,18 +30,19 @@ Tetrabox Inc. (株式会社Tetrabox, "we", "us") sets out this Privacy Policy to
 
 - An identifier linked to your Apple ID
 
-We do not receive your name or email address. If you signed in with an earlier version of the App, we keep the email address we received at that time until you delete your account, but we do not use it.
+We do not receive your name or email address. Email addresses received and ages entered in earlier versions of the App are kept until you delete your account, but we do not use them.
 
 ### Information we collect if you link your Apex account
 
-- Public stats of the linked account (level, rank, etc.), fetched from the Apex Legends Status API
+- The ID, platform, and name of the linked account, and its public stats (level, rank, etc.) and their history, fetched from the Apex Legends Status API
 
 ### Information collected automatically
 
 - Push notification token (only if you allow notifications)
-- Error reports from the App (these do not include information that identifies you)
+- Records of your actions in the App (when you read a chat, how many actions you take, etc.)
+- Error reports from the App (app version, error type, etc.; they do not include your user ID or the text of your posts)
 
-The App does not collect your location, contacts, or advertising identifier (IDFA). Photos are used only when you choose a profile picture.
+The App does not collect your location, contacts, or advertising identifier (IDFA). The photo library and camera are used only when you choose or take a profile picture.
 
 ## 3. How we use information
 
@@ -56,7 +57,7 @@ We do not use user information for advertising or marketing. If we need to use i
 ## 4. Information other users can see
 
 - Your profile and recruitments are visible to users signed in to the App.
-- Your in-game IDs and Discord username are visible only to people you have played with in a squad.
+- Your in-game IDs and Discord username are visible only to members of the same squad, while the squad is active.
 - Chat messages are visible only to members of that squad.
 - Feedback comments are shown without the sender's name.
 - You and people you block can no longer see each other's recruitments.
@@ -86,31 +87,38 @@ To deliver push notifications, the App sends the following information from your
 | --- | --- | --- | --- |
 | Firebase Cloud Messaging | Google LLC | Firebase installation ID, notification token | Delivering push notifications ([Google Privacy Policy](https://policies.google.com/privacy)) |
 
-The App contains no advertising or analytics modules. You can turn off notifications at any time in the iPhone Settings app under "Notifications".
+The App contains no advertising or analytics modules. To show rank and map images, the App also loads images from the Apex Legends Status servers (information needed for communication, such as your IP address, is sent at that time).
 
 ## 8. Retention and deletion
 
 We keep user information only as long as needed for the purposes above, and delete it when it is no longer needed.
 
 - Account information and posts are kept until you delete your account.
-- Chat messages in a squad from a one-off recruitment are deleted automatically within 2 days after the squad ends. Chat messages in a squad from an ongoing recruitment are kept until the recruitment or your account is deleted.
+- Chat messages in a squad from a one-off recruitment are deleted automatically within 2 days after the squad ends. Chat messages in a squad from an ongoing recruitment are kept until the squad is disbanded, and are deleted automatically within 2 days after that.
 - Inquiries are deleted 2 years after we receive them.
 
-You can delete your account at any time in the App from your profile picture (top left) → "Settings" → "Delete account". When you do, we delete your profile, posts, photos, and other data, and disconnect Sign in with Apple. Reports and inquiries you have sent are kept in a form that is no longer linked to you.
+You can delete your account at any time in the App from your profile picture (top left) → "Settings" → "Delete account". When you do, we delete your profile, posts, photos, and other data, and disconnect Sign in with Apple. Chat messages you have sent are also deleted. Reports and inquiries you have sent are kept in a form that is no longer linked to you.
 
 ## 9. Security
 
-We take necessary and appropriate measures to prevent leaks, loss, or damage of user information, such as encrypting communications and managing access rights.
+We take necessary and appropriate measures to prevent leaks, loss, or damage of user information, such as encrypting communications and managing access rights. We will describe these measures in detail without delay on request.
 
-## 10. Your requests
+## 10. Your choices and requests
 
-To ask us to disclose, correct, delete, stop using, or stop providing to third parties your information, contact us as described in Section 12. We will verify your identity and respond as required by law, free of charge.
+- Apart from your in-game ID, contact details, social media accounts, and profile picture are optional.
+- Linking your Apex account is optional, and you can unlink it in the App at any time.
+- You can turn off notifications at any time in the iPhone Settings app under "Notifications".
+- Deleting your account stops any further collection.
+
+To ask us to notify you of the purposes of use, or to disclose, correct, delete, stop using, or stop providing to third parties your information, or to disclose records of provision to third parties, send your request from "Contact us" in the App. We verify your identity by the account the request comes from. If you send your request by email, we will tell you how we verify your identity. Requests can also be made through a representative. We respond as required by law, free of charge.
 
 ## 11. Age
 
 The App is only for people 18 years of age or older.
 
 ## 12. Contact
+
+We accept questions and complaints about how we handle user information at:
 
 - In the App: your profile picture (top left) → "Contact us"
 - Email: soshiro.narita@tetrabox.tech

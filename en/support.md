@@ -24,9 +24,9 @@ You can sign in only with Sign in with Apple. Make sure you are signed in to you
 
 ### What can I do about someone who is bothering me?
 
-You can report and block someone from their profile, from a chat message (long-press it), or from a feedback comment. The other person is not told that you reported or blocked them. We aim to review reports within 24 hours.
+You can report and block someone from their profile, report a chat message by long-pressing it (and then block the sender), and report a feedback comment. The other person is not told that you reported or blocked them. We aim to review reports within 24 hours.
 
-You can unblock people from "Settings" → "Blocked".
+You can unblock people from your profile picture (top left) → "Settings" → "Blocked".
 
 ### I'm not getting notifications
 

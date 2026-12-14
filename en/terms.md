@@ -66,7 +66,7 @@ We have zero tolerance for objectionable content and abusive users. You must not
 
 ## Article 9 (Deleting your account)
 
-You can delete your account at any time in the App from "Settings" → "Delete account". Deletion cannot be undone.
+You can delete your account at any time in the App from your profile picture (top left) → "Settings" → "Delete account". Deletion cannot be undone.
 
 ## Article 10 (Disclaimers)
 
