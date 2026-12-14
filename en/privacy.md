@@ -57,7 +57,7 @@ We do not use user information for advertising or marketing. If we need to use i
 ## 4. Information other users can see
 
 - Your profile and recruitments are visible to users signed in to the App.
-- Your in-game IDs and Discord username are visible only to members of the same squad, while the squad is active.
+- Your in-game IDs and Discord username are visible only to members of the same squad, while the squad is active and for 24 hours after it ends.
 - Chat messages are visible only to members of that squad.
 - Feedback comments are shown without the sender's name.
 - You and people you block can no longer see each other's recruitments.
@@ -110,7 +110,7 @@ We take necessary and appropriate measures to prevent leaks, loss, or damage of 
 - You can turn off notifications at any time in the iPhone Settings app under "Notifications".
 - Deleting your account stops any further collection.
 
-To ask us to notify you of the purposes of use, or to disclose, correct, delete, stop using, or stop providing to third parties your information, or to disclose records of provision to third parties, send your request from "Contact us" in the App. We verify your identity by the account the request comes from. If you send your request by email, we will tell you how we verify your identity. Requests can also be made through a representative. We respond as required by law, free of charge.
+To ask us to notify you of the purposes of use, or to disclose, correct, delete, stop using, or stop providing to third parties your information, or to disclose records of provision to third parties, send your request from "Contact us" in the App. We verify your identity by the account the request comes from. If you send your request by email, we will tell you how we verify your identity. Requests can also be made through a representative. We send the result by email, so please include the email address where you want to receive our reply. We respond as required by law, free of charge.
 
 ## 11. Age
 
