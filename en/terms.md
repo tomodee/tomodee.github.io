@@ -7,7 +7,7 @@ title: Terms of Use
 
 # Terms of Use
 
-Last updated: December 14, 2026
+Last updated: December 16, 2026
 
 ## Article 1 (Application)
 
@@ -36,11 +36,12 @@ We have zero tolerance for objectionable content and abusive users. You must not
 3. Posting sexual or violent content, or content that encourages self-harm or suicide
 4. Posting other people's personal information without their consent
 5. Impersonating another person or account
-6. Spam, advertising, solicitation, or using the App for dating
-7. Promoting cheats or unauthorized tools, or anything else that violates the game's terms
-8. Anything illegal, against public order and morals, or that infringes the rights of others
-9. Interfering with the operation of the App
-10. Anything else we consider inappropriate
+6. Using the App for dating, including to seek a romantic or sexual relationship with someone you do not know
+7. Spam, advertising, or solicitation
+8. Promoting cheats or unauthorized tools, or anything else that violates the game's terms
+9. Anything illegal, against public order and morals, or that infringes the rights of others
+10. Interfering with the operation of the App
+11. Anything else we consider inappropriate
 
 ## Article 5 (Restrictions)
 
